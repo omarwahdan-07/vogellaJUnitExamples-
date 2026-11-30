@@ -11,7 +11,7 @@ import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.MethodSource;
 
 @DisplayName("Parameterized Test Examples")
-class ParameterizedTestExamples {
+class CalculatorParameterizedTest {
 
     @ParameterizedTest(name = "{0} × {1} = {2}")
     @MethodSource("multiplicationData")
